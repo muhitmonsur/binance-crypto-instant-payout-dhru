@@ -169,6 +169,7 @@ Your Wallet ← Funds (instant) ← Payment Verified ← Blockchain
 - ✅ No mandatory KYC for basic accounts
 - ✅ No personal identity verification required to get started
 - ✅ Secure API with HMAC signature verification
+- ✅ Payment callback rejects requests until API keys are configured, verifies the public key and HMAC with constant-time checks, and never cancels an order — see [CHANGELOG.md](CHANGELOG.md) and [SECURITY.md](SECURITY.md)
 - ✅ MIT licensed — fully open source, audit it yourself
 
 ---
